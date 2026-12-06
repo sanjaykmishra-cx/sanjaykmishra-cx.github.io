@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanjay Kumar Mishra | Customer Experience & Quality Manager</title>
+<meta name="description" content="Customer Experience & Quality Manager with 14+ years in telecom CX. Conversational AI quality, OTT launch readiness, project and process management.">
+<style>
+  :root{
+    --navy:#1F3864; --navy-2:#2a4a80; --ink:#1c2333; --muted:#5b6478; --line:#e3e7ef;
+    --bg:#f6f8fb; --card:#ffffff; --gold:#e8b339; --accent:#2f6fd6; --ok:#1f9d63; --bad:#c94a3d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  nav .brand{font-weight:700;color:var(--navy)}
+  nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
+  nav ul a{color:var(--muted);font-size:.92rem;font-weight:500}
+  nav ul a:hover{color:var(--navy)}
+  @media(max-width:720px){nav ul{display:none}}
+
+  /* hero */
+  header.hero{background:var(--navy);color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;right:-120px;top:0;bottom:0;width:520px;background:linear-gradient(115deg,transparent 0 30%,rgba(255,255,255,.05) 30% 70%,transparent 70%)}
+  .hero .tag{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;margin:0 0 10px}
+  .hero .role{font-size:1.2rem;color:#d6e1f2;margin:0 0 6px;font-weight:600}
+  .hero .sub{color:#aabedc;margin:0 0 28px;max-width:640px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:8px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer}
+  .btn.primary{background:var(--gold);color:#1c2333}
+  .btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(31,56,100,.07)}
+  .stat b{display:block;font-size:1.7rem;color:var(--navy)}
+  .stat span{color:var(--muted);font-size:.88rem}
+  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:64px 0 8px}
+  h2{font-size:1.6rem;margin:0 0 6px;color:var(--navy)}
+  .lead{color:var(--muted);margin:0 0 26px;max-width:700px}
+  .rule{width:64px;height:4px;background:var(--gold);border-radius:2px;margin:0 0 14px}
+
+  /* case studies */
+  .cases{display:grid;gap:14px}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .case button{all:unset;display:flex;justify-content:space-between;align-items:center;width:100%;padding:18px 20px;cursor:pointer;box-sizing:border-box}
+  .case button:focus-visible{outline:2px solid var(--accent)}
+  .case h3{margin:0;font-size:1.08rem}
+  .case .k{color:var(--muted);font-size:.88rem;margin-top:2px}
+  .case .chev{transition:transform .2s;color:var(--navy);font-size:1.2rem}
+  .case.open .chev{transform:rotate(90deg)}
+  .case .body{display:none;padding:0 20px 20px;border-top:1px solid var(--line)}
+  .case.open .body{display:block}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:16px 0 6px}
+  .step{background:var(--bg);border-radius:10px;padding:12px;font-size:.9rem}
+  .step b{display:block;color:var(--navy);margin-bottom:2px}
+  .case ul{margin:10px 0 0;padding-left:18px}
+  .case li{margin:4px 0}
+
+  /* demo */
+  .demo{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .demo .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .demo .tabs button{border:1px solid var(--line);background:var(--bg);padding:8px 12px;border-radius:20px;cursor:pointer;font:inherit;font-size:.88rem}
+  .demo .tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .chat{display:grid;gap:8px;margin-bottom:14px}
+  .bubble{max-width:78%;padding:10px 13px;border-radius:12px;font-size:.93rem}
+  .bubble.u{justify-self:end;background:#e7effc}
+  .bubble.b{justify-self:start;background:var(--bg)}
+  .rubric{display:grid;gap:6px}
+  .crit{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:8px;background:var(--bg);font-size:.9rem}
+  .pill{font-weight:700;font-size:.8rem;padding:2px 9px;border-radius:20px;white-space:nowrap;align-self:center}
+  .pill.ok{background:#e3f5ec;color:var(--ok)} .pill.bad{background:#fbe8e6;color:var(--bad)}
+  .verdict{margin-top:12px;font-weight:700}
+  .note{color:var(--muted);font-size:.82rem;margin-top:10px}
+
+  /* projects */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{margin:6px 0 6px;font-size:1.05rem}
+  .card p{margin:0;color:var(--muted);font-size:.93rem}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chip{font-size:.78rem;background:var(--bg);border:1px solid var(--line);padding:3px 9px;border-radius:20px;color:var(--muted)}
+  .emoji{font-size:1.5rem}
+
+  /* timeline */
+  .tl{position:relative;padding-left:26px}
+  .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .t{position:relative;margin-bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;cursor:pointer}
+  .t::before{content:"";position:absolute;left:-23px;top:20px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+  .t.now::before{background:var(--gold);border-color:var(--gold)}
+  .t .head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:14px 18px}
+  .t .head b{color:var(--ink)}
+  .t .head span{color:var(--muted);font-size:.88rem}
+  .t .det{display:none;padding:0 18px 14px;color:var(--muted);font-size:.93rem}
+  .t.open .det{display:block}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .skills .card ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:.92rem}
+
+  footer{margin-top:64px;background:var(--navy);color:#cbd6ea;padding:40px 0}
+  footer h2{color:#fff}
+  footer .btns{margin-top:18px}
+  footer small{display:block;margin-top:26px;color:#8fa3c4}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Sanjay Kumar Mishra</div>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#demo">How I test AI</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag">Telecom CX · Conversational AI · Launch readiness</div>
+    <h1>Sanjay Kumar Mishra</h1>
+    <p class="role">Customer Experience &amp; Quality Manager at Bharti Airtel</p>
+    <p class="sub">I make sure customer journeys, chatbots and voicebots work before customers ever see them, and I run launches so nothing slips through. Open to project, process, CX and quality manager roles in Lucknow and Gurgaon.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:sanjaykmishra1991@gmail.com">✉ Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/sanjay-kumar-mishra-034610399" target="_blank" rel="noopener">in LinkedIn</a>
+      <a class="btn ghost" href="#work">See my work ↓</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>14+</b><span>years in telecom &amp; consumer-service CX</span></div>
+    <div class="stat"><b>36</b><span>OTT launches delivered at Airtel</span></div>
+    <div class="stat"><b>5</b><span>channels: chatbot, smartbot, voicebot, IVR, agent-assist</span></div>
+    <div class="stat"><b>3 yrs 3 mos</b><span>from Deputy Manager to Manager</span></div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>How I work</h2>
+    <p class="lead">Three things I do every week. Click a card to see the method. (Shared at a general level; no confidential Airtel details.)</p>
+    <div class="cases">
+
+      <div class="case open">
+        <button aria-expanded="true"><div><h3>Launch readiness for OTT launches</h3><div class="k">Manager, CX – OTT &amp; GTM Readiness · 36 launches so far</div></div><span class="chev">›</span></button>
+        <div class="body">
+          <p>Every OTT benefit Airtel launches has to work on day one across the chatbot, smartbot, voicebot, IVR and the agent-assist portal that care advisors use. I own that readiness end to end.</p>
+          <div class="steps">
+            <div class="step"><b>1. Walkthrough</b>Understand the offer with the product team.</div>
+            <div class="step"><b>2. Journeys</b>Turn BRD, PRD and Figma into customer and advisor journeys.</div>
+            <div class="step"><b>3. Readiness</b>Line up NLU, voicebot scripts and Hindi flows with Engineering and Data Science.</div>
+            <div class="step"><b>4. Go / no-go</b>Track risks and blockers; give a clear go/no-go input.</div>
+            <div class="step"><b>5. Health check</b>Post-launch checks, triage and fixes.</div>
+          </div>
+          <ul>
+            <li>One readiness tracker for every launch: scope, owners, timelines, dependencies, status.</li>
+            <li>Regular status reporting to leadership and to product, IT, care and partner teams.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case">
+        <button aria-expanded="false"><div><h3>A quality framework for conversational AI</h3><div class="k">Manager, QA &amp; CX · golden test set + AI-as-judge</div></div><span class="chev">›</span></button>
+        <div class="body">
+          <p>Bots answer in thousands of ways, so "it looked fine in testing" isn't good enough. I led a team of quality analysts and built a repeatable way to judge bot answers.</p>
+          <div class="steps">
+            <div class="step"><b>Golden test set</b>Real customer intents and phrasings, including Hindi and mixed language.</div>
+            <div class="step"><b>Clear criteria</b>Right intent, correct answer, journey completed, right tone.</div>
+            <div class="step"><b>AI-as-judge</b>An AI scores answers at scale; humans review the edge cases.</div>
+            <div class="step"><b>Release gate</b>UAT and regression before every release; defects tracked to closure.</div>
+          </div>
+          <p class="note">Try a simplified version of this in "How I test AI" below.</p>
+        </div>
+      </div>
+
+      <div class="case">
+        <button aria-expanded="false"><div><h3>From the service floor to manager</h3><div class="k">Quatrro → Aegis → Swiggy → Startek → Airtel</div></div><span class="chev">›</span></button>
+        <div class="body">
+          <p>I started by taking customer calls in 2012 and have worked every layer of customer service since: calls, email, escalations, social media care, team leadership, testing and now launch management.</p>
+          <ul>
+            <li>I know SLA, FTR and CSAT from the floor, not just from dashboards.</li>
+            <li>At Startek I led a social-media care team for Airtel, with real-time audits of advisor replies.</li>
+            <li>At Airtel I moved from hands-on UAT to leading a QA team to owning launches.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>How I test AI: try it</h2>
+    <p class="lead">A simplified version of how I judge a bot's answer. Pick a customer message to see the bot's reply and how it scores.</p>
+    <div class="demo">
+      <div class="tabs" id="tabs"></div>
+      <div class="chat" id="chat"></div>
+      <div class="rubric" id="rubric"></div>
+      <div class="verdict" id="verdict"></div>
+      <div class="note">Illustrative example written for this page. Not real Airtel data.</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>What I build with AI</h2>
+    <p class="lead">Things I build in my own time, on my own laptop.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="emoji">🎙️</div>
+        <h3>Jarvis: a personal voice assistant</h3>
+        <p>A voice assistant app on my Mac with a custom Indian voice, built with AI coding tools, ElevenLabs and Gemini. I designed how it talks and tested it like a product.</p>
+        <div class="chips"><span class="chip">Voice AI</span><span class="chip">ElevenLabs</span><span class="chip">Gemini</span><span class="chip">Conversation design</span></div>
+      </div>
+      <div class="card">
+        <div class="emoji">✅</div>
+        <h3>Prompting for test cases</h3>
+        <p>A repeatable method for using AI to draft test cases that cover the unhappy paths too (expiry, lockout, no network), with a human review step.</p>
+        <div class="chips"><span class="chip">Prompt engineering</span><span class="chip">QA</span><span class="chip">ChatGPT · Claude · Gemini</span></div>
+      </div>
+      <div class="card">
+        <div class="emoji">🌐</div>
+        <h3>This website</h3>
+        <p>Designed and built with AI, then checked line by line by me. The same way I treat any AI output at work: AI drafts, the human proofs.</p>
+        <div class="chips"><span class="chip">AI-assisted build</span><span class="chip">HTML</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Career journey</h2>
+    <p class="lead">Click any role to see what I did.</p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Customer experience</h3><ul><li>Journey design &amp; mapping</li><li>Self-service adoption</li><li>FTR, SLA, CSAT</li><li>Escalation management</li></ul></div>
+      <div class="card"><h3>Quality &amp; testing</h3><ul><li>UAT, SIT, regression</li><li>Test scenario design</li><li>Defect management</li><li>Release readiness</li></ul></div>
+      <div class="card"><h3>Conversational AI</h3><ul><li>Chatbot, voicebot, IVR testing</li><li>NLU intents &amp; entities</li><li>Hindi / vernacular flows</li><li>AI output quality review</li></ul></div>
+      <div class="card"><h3>Program &amp; people</h3><ul><li>Launch planning &amp; tracking</li><li>Go/no-go governance</li><li>Stakeholder management</li><li>Team leadership &amp; coaching</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Beyond work</h2>
+    <p class="lead">I'm a published Hindi author and scriptwriter (AAFT certificates in Script Writing and Radio Jockey &amp; Voice Over). Writing is why my test cases, bot scripts and status reports are clear. Languages: Hindi, English, Bhojpuri. B.A., IGNOU.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>Open to project, process, customer experience and quality manager roles in Lucknow and Gurgaon.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:sanjaykmishra1991@gmail.com">✉ sanjaykmishra1991@gmail.com</a>
+      <a class="btn ghost" href="tel:+919643339969">📞 +91 96433 39969</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/sanjay-kumar-mishra-034610399" target="_blank" rel="noopener">in LinkedIn</a>
+    </div>
+    <small>Designed and built with AI by Sanjay Kumar Mishra · 2026</small>
+  </div>
+</footer>
+
+<script>
+// case study accordions
+document.querySelectorAll('.case button').forEach(b=>{
+  b.addEventListener('click',()=>{const c=b.parentElement;const o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+});
+
+// AI test demo
+const samples=[
+  {label:"Recharge pack query",user:"Mera 299 wala pack kab expire hoga?",bot:"Aapka ₹299 pack 14 tareekh ko expire hoga. Kya aap auto-renew on karna chahenge?",
+   crit:[["Understood the intent (pack expiry)",1],["Answer is correct and specific",1],["Replied in the customer's language",1],["Offers a useful next step",1]]},
+  {label:"OTT benefit not working",user:"I got a free OTT subscription with my plan but the app says no subscription.",bot:"Here are our latest plans with OTT benefits! Check them out.",
+   crit:[["Understood the intent (benefit not activated)",0],["Answer solves the problem",0],["Replied in the customer's language",1],["Offers a useful next step (claim / escalate)",0]]},
+  {label:"Angry customer",user:"Third time calling!! Internet down since morning.",bot:"Sorry for the trouble. I can see an outage in your area; it should be fixed by 6 pm. I've also raised a complaint for you: ref 48213.",
+   crit:[["Understood the intent (outage)",1],["Acknowledged the frustration",1],["Gave a clear timeline",1],["Created a trackable complaint",1]]}
+];
+const tabs=document.getElementById('tabs'),chat=document.getElementById('chat'),rub=document.getElementById('rubric'),ver=document.getElementById('verdict');
+function show(i){
+  [...tabs.children].forEach((t,j)=>t.classList.toggle('on',i===j));
+  const s=samples[i];
+  chat.innerHTML='';
+  const u=document.createElement('div');u.className='bubble u';u.textContent=s.user;
+  const b=document.createElement('div');b.className='bubble b';b.textContent='🤖 '+s.bot;
+  chat.append(u,b);
+  rub.innerHTML='';
+  let score=0;
+  s.crit.forEach(([t,p])=>{score+=p;const d=document.createElement('div');d.className='crit';
+    const span=document.createElement('span');span.textContent=t;
+    const pill=document.createElement('span');pill.className='pill '+(p?'ok':'bad');pill.textContent=p?'Pass':'Fail';
+    d.append(span,pill);rub.append(d);});
+  const pass=score===s.crit.length;
+  ver.textContent=`Score ${score}/${s.crit.length}: `+(pass?'Ready to ship ✅':'Back to the team for a fix ❌');
+  ver.style.color=pass?'var(--ok)':'var(--bad)';
+}
+samples.forEach((s,i)=>{const t=document.createElement('button');t.textContent=s.label;t.onclick=()=>show(i);tabs.append(t)});
+show(0);
+
+// timeline
+const roles=[
+  {r:"Manager, Customer Experience – OTT & GTM Readiness",c:"Bharti Airtel",d:"Oct 2026 – Present",now:1,t:"Own launch readiness for OTT launches across chatbot, smartbot, voicebot, IVR and the agent-assist portal; 36 launches delivered. Readiness tracker, go/no-go inputs, post-launch health checks."},
+  {r:"Manager, Quality Assurance & Customer Experience",c:"Bharti Airtel",d:"Feb 2026 – Oct 2026",t:"Led a team of quality analysts testing AI voicebots, chatbots, IVR and app journeys. Built the golden test set and AI-as-judge framework."},
+  {r:"Deputy Manager, Omnichannel UAT & Customer Experience",c:"Bharti Airtel",d:"Nov 2022 – Feb 2026",t:"UAT, SIT, regression and sanity testing across app, web, bot and IVR; test design, defect management and production validation."},
+  {r:"Team Leader – Social Media Customer Care",c:"Startek (Airtel process)",d:"Feb 2021 – Nov 2022",t:"Led a frontline team handling Airtel complaints on Twitter, Facebook, Instagram and LinkedIn; SLA, FTR and CSAT delivery; real-time audits of advisor replies."},
+  {r:"Customer Care Executive – Customer Delight & Escalations",c:"Bundl Technologies (Swiggy)",d:"Sep 2018 – Feb 2021",t:"Resolved escalated customer, delivery-partner and restaurant issues across chat and voice."},
+  {r:"Senior Customer Service Representative",c:"Aegis (Airtel process)",d:"Aug 2014 – Sep 2018",t:"Handled customer queries, complaints and email escalations; found root issues and mentored new joiners."},
+  {r:"Customer Service Representative",c:"Quatrro",d:"Jan 2012 – Aug 2014",t:"Inbound calls from US customers, within SLA and quality targets."}
+];
+const tl=document.getElementById('tl');
+roles.forEach((x,i)=>{
+  const el=document.createElement('div');el.className='t'+(x.now?' now':'')+(i===0?' open':'');
+  el.innerHTML=`<div class="head"><div><b></b><br><span class="co"></span></div><span class="dt"></span></div><div class="det"></div>`;
+  el.querySelector('b').textContent=x.r;el.querySelector('.co').textContent=x.c;el.querySelector('.dt').textContent=x.d;el.querySelector('.det').textContent=x.t;
+  el.addEventListener('click',()=>el.classList.toggle('open'));
+  tl.append(el);
+});
+</script>
+</body>
+</html>
